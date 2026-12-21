@@ -1,0 +1,8 @@
+plan_id,plan_name,plan_type,monthly_fee_usd,monthly_fee_khr,data_gb,voice_min,contract_months
+PRE-BASIC,Pay as you go,Prepaid,0.0,0,,,0
+PRE-WEEKLY,Weekly Data,Prepaid,6.0,24600,8,100,0
+PRE-DATA5,Monthly Data 5,Prepaid,6.0,24600,20,200,0
+PRE-DATA10,Monthly Data 10,Prepaid,10.0,41000,60,500,0
+POST-15,Postpaid 15,Postpaid,15.0,61500,30,500,12
+POST-25,Postpaid 25,Postpaid,25.0,102500,80,1000,12
+POST-45,Postpaid 45,Postpaid,45.0,184500,200,3000,12
